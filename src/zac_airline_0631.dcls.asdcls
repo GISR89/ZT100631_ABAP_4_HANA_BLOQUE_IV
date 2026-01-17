@@ -1,0 +1,8 @@
+@EndUserText.label: 'Access Control - Analisys'
+@MappingRole: true
+define role ZAC_AIRLINE_0631 {
+    grant select on ZV_Airline_0631
+                    where ( carrid ) = aspect pfcg_auth( Z_CARRID06, carrid, actvt = '03' )
+                    and Currcode = 'EUR';
+                        
+}
